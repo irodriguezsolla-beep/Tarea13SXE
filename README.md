@@ -17,11 +17,9 @@ Ajuste de inventario aplicado
 ### EJERCICIO 2. COBROS Y PAGOS. capturas de la lista de facturas de cliente y de la de proveedor con las columnas Importe adeudado y Estado del pago, donde se vea cada factura con su número o referencia; de la F2026-0103 con el cobro parcial y el importe adeudado; y de la factura del alquiler con su pago
 
 Clientes:
-![FacturasClientes.png](src/Fotos/FacturasClientes.png)
-
+![FActurasClientesbien.png](src/Fotos/FActurasClientesbien.png)
 Provedores:
-![FacturasProvedores.png](src/Fotos/FacturasProvedores.png)
-
+![FActurasClientesbien.png](src/Fotos/FActurasClientesbien.png)
 
 ### EJERCICIO 3. COMPRA. capturas del pedido de compra antes y después de facturar, donde se vean las columnas Recibido y Facturado y los botones inteligentes de la parte superior; de la recepción validada con los tres números de serie; y de la factura del proveedor con su referencia y su estado del pago.
 
@@ -74,5 +72,7 @@ Comprobación
 ![Comprobacion.png](src/Fotos/Comprobacion.png)
 
 
-
+### Declaración de IA
+Use la ia para el primer ejercicio porque al crear los objetos de los almacenes no se me creaban y cuando creaba uno mal no era capaz de borrarlo.
+Todo lo demás fui capaz de hacerlo con las explicaciones del mismo ejercicio.
 
